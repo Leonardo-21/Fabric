@@ -1,0 +1,11 @@
+{
+  "executableFile": "createTablefromParquet.py",
+  "defaultLakehouseArtifactId": "e95c7986-6df8-4a85-abd7-914abe2cee03",
+  "mainClass": "",
+  "additionalLakehouseIds": [],
+  "retryPolicy": null,
+  "commandLineArguments": "",
+  "additionalLibraryUris": [],
+  "language": "Python",
+  "environmentArtifactId": null
+}

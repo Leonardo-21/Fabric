@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SparkJobDefinition",
+    "displayName": "Spark",
+    "description": "Definición de trabajo de Spark"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "32d525d6-1910-9f30-4716-4935da5853de"
+  }
+}
